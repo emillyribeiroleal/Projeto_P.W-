@@ -1,0 +1,349 @@
+*{
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90px;
+    width: 110%;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    border-radius: 5px;
+    background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+}
+
+.nav-lista li {
+    display: inline-flex; /*colocar os nomes do header lado a lado*/
+    list-style: none;
+    padding-inline: 20px;
+    justify-content: center;
+    text-align: center;
+    border-bottom: #54281C;
+}
+
+a {
+    /*text-decoration: none;*/
+    color: rgb(252, 247, 255);
+}
+
+a:hover{
+    font-weight: bold; 
+    color: #a05ed7;
+}
+
+.inicio:hover,
+.simples:hover,
+.completo:hover,
+.batida:hover,
+.shake:hover,
+.complementos:hover,
+.kids:hover,
+.preco:hover,
+.video:hover
+{
+    transform: scale(1.01); /* multiplica o tamanho da section pelo fator dado, aumentando desde o centro sem afetar o layout */
+}
+
+:target {
+  scroll-margin-top: 100px;/*onde a section parar*/
+}
+
+h1 {
+    color: #9849d4;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 5px;
+   /* -webkit-text-stroke: 4px#2c044b; duvida sincera*/
+    
+}
+
+h2 {
+    color: rgb(154, 109, 209);
+    font-size: 32px;
+    margin-bottom: 5px; /*determina espaçamento quanto ao elemento de baixo*/
+    margin-top: 0px;
+}
+
+.subtitulo {
+    color: #fffefe;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+}
+
+
+p {
+    color: rgb(220, 220, 200);
+    font-size: 16px;
+    margin-bottom: 10px; /*determina espaçamento quanto ao elemento de baixo*/
+    margin-top: 0;
+    padding-bottom: 5px;
+}
+
+img {
+    width: 290px;
+    height: 290px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #54281C;
+}
+
+section {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px; /*estabele espaçamento entre linhas e colunas*/
+    margin: 20px auto; /*define o espaçamento entre cada uma das sections*/
+    width: 70%;
+    margin-left: 15%;
+    padding: 20px; /*define espaçamento interno (conteúdo/borda)*/
+    border-radius: 20px;
+    border:  7px solid#8f28dd;
+    box-shadow: 0px 10px 25px #9847c0;
+}
+
+.descriçoes li {
+    list-style: none;
+    margin-top: 0;
+    padding-left: 1px; /*espaçamento entre imagem e texto (da esquerda para direita)*/
+}
+
+
+
+.conteudo { /*determina que tudo dentro da classe (<img>, <h2>, <p> e <ul>/<li>) fiquem centralizados*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+}
+
+.simples {
+    background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+}
+
+.completo { 
+       background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+
+}
+.batida { 
+    background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+ }
+.shake { 
+        background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+
+}
+.complementos { 
+        background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+
+}
+.kids { 
+        background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+    
+
+}
+.preco {
+    background:linear-gradient( rgb(49, 2, 66), rgb(108, 18, 141), rgb(180, 19, 239));
+}
+iframe{
+    width: 50%;
+    margin: 20px auto; /* Centraliza o bloco na página e dá espaço em cima/baixo */
+    padding: 20px; 
+    border-radius: 50px;
+    
+    /* Para alinhar o TEXTO e elementos dentro do bloco */
+    text-align: center; 
+    
+    /* Se quiser usar ícones e texto alinhados perfeitamente */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+footer {
+    text-align: center;
+    font-size: 10px;
+    padding: 10px;
+    margin-bottom: 0;
+}
+
+footer p {
+    color: #b79dbe;
+    margin: 150px;
+}
+body {
+    background-image: url(./fundo.png); /* Nome do seu arquivo de imagem */
+    background-size: cover;      /* Faz a imagem cobrir a tela inteira sem sobrar espaço */
+    background-position: center; /* Centraliza a imagem */
+    background-attachment: fixed;/* A imagem fica parada enquanto você rola o site (efeito chique!) */
+    background-repeat: no-repeat;/* Impede que a imagem fique se repetindo igual piso */
+}
+.slogan{
+    color: #be74fb;
+    font-size: 70px;
+    text-align: center;
+    margin-bottom: 5px;
+    margin-top: 100px;
+
+}
+.acom1{
+    border-radius: 30px;
+}
+
+h1 {
+    /* Ativa a fonte que você baixou */
+    font-family: 'DynaPuff', cursive;
+    
+    /* Faz o efeito de gradiente que você pediu no começo */
+    background: linear-gradient(#b864d9, #895eb4,#5c15a4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 60px; /* Ajuste o tamanho como quiser */
+}
+
+.simples li{
+    list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+
+}
+.completo li{
+    list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+}
+.batida li{
+     list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+}
+.shake li{
+     list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+}
+.complementos li{
+     list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+}
+
+.kids li {
+    list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+}
+.preco li {
+    list-style: none; /* Tira o ícone padrão */
+    background-image: url('./icone.png'); /* Coloca seu ícone */
+    background-repeat: no-repeat;
+    background-size: 30px; /* AQUI você controla o tamanho do ícone! */
+    background-position: left center; /* Alinha na esquerda */
+    padding-left: 35px; /* Abre espaço para o ícone não ficar em cima do texto */
+    
+    color: rgb(255, 255, 255);
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    text-align: left;
+}
+@media (max-windth:780px){
+.site{
+        flex-direction: column;
+        align-items: center;
+        display: flex;
+    }
+}
+.video {
+    width: 750px;      /* Define uma largura fixa menor */
+    height: 350px;     /* Define uma altura fixa proporcional para o vídeo vertical */
+    object-fit: cover; /* Faz o vídeo preencher todo o espaço sem sobrar fundo amarelo */
+    display: block;
+    margin: 20px auto; /* Centraliza e dá um respiro em cima/baixo */
+    border-radius: 15px; /* Arredondamento mais suave em pixels */
+    box-shadow: 0px 5px 15px rgba(151, 88, 194); /* Sombra mais sutil */
+    box-shadow: 25px 10px 25px #9847c0;
+    border: 4px solid #8f28dd; /* Borda um pouco mais fina */
+}
+
+
+
+.logo img {
+  height: 70px; /* Controle o tamanho do seu logo por aqui */
+  width: auto;  /* Mantém a proporção */
+  display: block;
+  border: 0cap;
+  border-radius: 20px;
+}
+.endereco h2{
+    color: #cca4f4;
+    text-align: center;
+    justify-items: center;
+}
+form{
+    
+    background-color: #ffffff;
+    width: 30%;
+    border-radius: 10px;
+    padding-left: 2%;
+    text-align: center;
+    justify-items: center;
+   
+}
